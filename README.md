@@ -25,9 +25,9 @@ Sou graduando em Ciência da Computação pela Universidade Federal de Mato Gros
 
 Minha trajetória na tecnologia começou antes da graduação, através da programação e da pesquisa científica. Durante minha formação técnica, fui bolsista de iniciação científica do CNPq e participei da publicação de três artigos científicos.
 
-Atualmente, concentro meus estudos em desenvolvimento Back-end, banco de dados, automação e qualidade de software. Gosto de compreender como os sistemas funcionam por trás das interfaces e transformar problemas em soluções organizadas, eficientes e confiáveis.
+Atualmente, direciono meus estudos para desenvolvimento Back-end, banco de dados, automação e engenharia de software. Tenho interesse em compreender como os sistemas funcionam por trás das interfaces e transformar problemas em soluções organizadas, eficientes e confiáveis.
 
-Busco minha primeira oportunidade de estágio na área de tecnologia, com preferência por desenvolvimento Back-end, mas também estou aberto a outras áreas que proporcionem aprendizado e crescimento profissional.
+Busco uma oportunidade de estágio que me permita aplicar meus conhecimentos, adquirir experiência prática e evoluir profissionalmente. Tenho preferência por desenvolvimento Back-end, mas estou aberto a outras áreas da tecnologia.
 
 ```yaml
 perfil:
@@ -47,36 +47,29 @@ perfil:
 
 ## 📂 Projetos em destaque
 
-### TransportControl — Gerenciamento de Frotas
-
-Projeto acadêmico voltado ao gerenciamento de veículos, motoristas, viagens e manutenções.
-
-- Modelagem de banco de dados relacional.
-- Persistência de dados com JPA e Hibernate.
-- Implementação de regras de negócio.
-- Triggers e stored procedures em MySQL.
-- Validação de dados e testes automatizados.
-- 30 testes executados com sucesso na última validação.
-
-`Java` `MySQL` `JPA` `Hibernate` `Maven` `SQL`
-
-> Projeto acadêmico em evolução, com foco em qualidade de código e integridade de dados.
-
----
-
 ### [Automação Python — IFMT](https://github.com/pedrofranz/Automacao-Python-IFMT)
 
-Projeto relacionado à automação utilizando Python, desenvolvido no contexto da minha trajetória no IFMT.
+Projeto relacionado à automação utilizando Python, desenvolvido durante minha trajetória no Instituto Federal de Mato Grosso.
 
-`Python` `Automação`
+`Python` `Automação` `Resolução de Problemas`
 
 ---
 
 ### [Locadora](https://github.com/pedrofranz/Locadora)
 
-Projeto de programação voltado ao contexto de um sistema de locação.
+![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-D97706?style=flat-square)
 
-`Desenvolvimento de Software` `Lógica de Programação`
+Projeto acadêmico em desenvolvimento, no qual aplico conhecimentos adquiridos durante a graduação em Ciência da Computação.
+
+`Desenvolvimento de Software` `Banco de Dados` `Java`
+
+---
+
+### [Programação III](https://github.com/pedrofranz/Prog-III)
+
+Repositório de atividades e projetos desenvolvidos durante a disciplina de Programação III.
+
+`Programação` `Desenvolvimento de Software`
 
 ---
 
@@ -86,9 +79,9 @@ Projeto de programação voltado ao contexto de um sistema de locação.
 <br>
 
 - [Programação I](https://github.com/pedrofranz/Prog-I)
-- [Programação III](https://github.com/pedrofranz/Prog-III)
 - [Estrutura de Dados I](https://github.com/pedrofranz/ED-1)
 - [Projetos HTML e CSS](https://github.com/pedrofranz/html-css)
+- [Todos os repositórios](https://github.com/pedrofranz?tab=repositories)
 
 </details>
 
@@ -113,7 +106,7 @@ Encontro Nacional de Computação dos Institutos Federais — EnCompIF, 2024.
 
 [![DOI](https://img.shields.io/badge/DOI-10.5753%2Fencompif.2024.2629-6366F1?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.5753/encompif.2024.2629)
 
-**Outros trabalhos e eventos**
+### Outros trabalhos e eventos
 
 - Colaboração em Pesquisa entre os Institutos Federais do Centro-Oeste: Identificando oportunidades para o futuro — ENATI, 2023.
 - Congresso da Sociedade Brasileira de Computação — CSBC.
@@ -126,7 +119,7 @@ Encontro Nacional de Computação dos Institutos Federais — EnCompIF, 2024.
 <tr>
 <td valign="top" width="50%">
 
-### Linguagens
+### Linguagens de programação
 
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js&perline=5" alt="Java, Python, C, C++ e JavaScript"/>
 
@@ -179,6 +172,7 @@ Encontro Nacional de Computação dos Institutos Federais — EnCompIF, 2024.
 - Testes automatizados e qualidade de código.
 - Concorrência e programação paralela.
 - Boas práticas de versionamento e documentação.
+- Automação de processos e fluxos de desenvolvimento.
 
 <!-- ==================== EDUCATION ==================== -->
 
@@ -192,11 +186,32 @@ Encontro Nacional de Computação dos Institutos Federais — EnCompIF, 2024.
 
 <!-- ==================== ACTIVITY ==================== -->
 
-## 📊 Atividade no GitHub
+## 🌐 Contribution Landscape
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pedrofranz&bg_color=0d1117&color=a5b4fc&line=818cf8&point=c4b5fd&area=true&hide_border=true" alt="Gráfico de atividade no GitHub"/>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./profile-3d-contrib/franz-midnight.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./profile-3d-contrib/franz-light.svg"
+  />
+  <img
+    width="100%"
+    alt="Pedro Franz - 3D Contribution Graph"
+    src="./profile-3d-contrib/franz-midnight.svg"
+  />
+</picture>
+
+<sub>Franz Midnight — Custom 3D visualization</sub>
+
+<br>
+
+![GitHub Actions](https://img.shields.io/badge/Automated_with-GitHub_Actions-6366F1?style=flat-square&logo=githubactions&logoColor=white)
+![Update](https://img.shields.io/badge/Updated-Daily-238636?style=flat-square)
 
 </div>
 
@@ -206,7 +221,7 @@ Encontro Nacional de Computação dos Institutos Federais — EnCompIF, 2024.
 
 Estou em busca de oportunidades para aplicar meus conhecimentos, colaborar com equipes de desenvolvimento e evoluir profissionalmente.
 
-Tenho preferência por Desenvolvimento Back-end, mas estou aberto a outras oportunidades na área de tecnologia.
+Tenho preferência por Desenvolvimento Back-end, mas estou aberto a outras oportunidades na área de tecnologia, pesquisa e inovação.
 
 [![GitHub](https://img.shields.io/badge/GitHub-pedrofranz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pedrofranz)
 
