@@ -1,0 +1,37 @@
+
+[
+  {
+    "type": "normal",
+    "fileName": "franz-midnight.svg",
+    "backgroundColor": "#0D1117",
+    "foregroundColor": "#E6EDF3",
+    "strongColor": "#A5B4FC",
+    "weakColor": "#8B949E",
+    "radarColor": "#818CF8",
+    "growingAnimation": true,
+    "contribColors": [
+      "#161B22",
+      "#312E81",
+      "#4F46E5",
+      "#818CF8",
+      "#C4B5FD"
+    ]
+  },
+  {
+    "type": "normal",
+    "fileName": "franz-light.svg",
+    "backgroundColor": "#FFFFFF",
+    "foregroundColor": "#24292F",
+    "strongColor": "#4338CA",
+    "weakColor": "#656D76",
+    "radarColor": "#6366F1",
+    "growingAnimation": true,
+    "contribColors": [
+      "#EBEDF0",
+      "#C7D2FE",
+      "#818CF8",
+      "#4F46E5",
+      "#3730A3"
+    ]
+  }
+]
