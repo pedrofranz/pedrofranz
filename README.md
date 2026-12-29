@@ -55,13 +55,35 @@ Projeto relacionado à automação utilizando Python, desenvolvido durante minha
 
 ---
 
-### [Locadora](https://github.com/pedrofranz/Locadora)
+### [Aura Beauty | E-commerce Full-stack](https://github.com/pedrofranz/AuraBeauty)
 
-![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-D97706?style=flat-square)
+![Status](https://img.shields.io/badge/MVP-Validado_localmente-238636?style=flat-square) ![Vibe coding](https://img.shields.io/badge/Desenvolvimento-Vibe_coding-6366F1?style=flat-square)
 
-Projeto acadêmico em desenvolvimento, no qual aplico conhecimentos adquiridos durante a graduação em Ciência da Computação.
+Loja fictícia de cosméticos desenvolvida para portfólio e aprendizado com auxílio de IA (vibe coding). Integra uma vitrine React a uma API REST em Java com Spring Boot e MySQL.
 
-`Desenvolvimento de Software` `Banco de Dados` `Java`
+- Catálogo com busca, filtros, carrinho e checkout simulado.
+- Autenticação, histórico de pedidos e painel administrativo de produtos, pedidos e estoque.
+- Transações para manter a consistência dos pedidos e estoques, proteção CSRF e testes automatizados.
+
+**Validação:** 21 testes no back-end e 11 no front-end aprovados na demonstração inicial. Compra e entrega simuladas, sem pagamentos reais. [Ver documentação da validação](https://github.com/pedrofranz/AuraBeauty/blob/main/docs/VALIDACAO.md).
+
+`Java` `Spring Boot` `API REST` `MySQL` `React` `TypeScript` `Testes automatizados`
+
+---
+
+### Locadora | TransportControl — Gestão de Frotas
+
+![Projeto acadêmico](https://img.shields.io/badge/Projeto-Acad%C3%AAmico-6366F1?style=flat-square) ![Testes](https://img.shields.io/badge/Testes-30_aprovados-238636?style=flat-square)
+
+Sistema acadêmico de gestão de veículos, motoristas, viagens e manutenções, com camada de persistência em Java e MySQL.
+
+- Modelagem relacional e acesso a dados com JPA/Hibernate e padrão DAO.
+- Triggers, procedures e transações para validar regras de negócio e atualizar a quilometragem no encerramento de viagens.
+- 30 testes automatizados aprovados na validação do back-end, em banco de testes separado.
+
+`Java` `MySQL` `SQL` `JPA/Hibernate` `JUnit` `Maven`
+
+*Repositório privado.*
 
 ---
 
